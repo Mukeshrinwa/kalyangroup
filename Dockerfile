@@ -1,4 +1,4 @@
 FROM caddy:alpine
 
-# Copy all files from the current folder to Caddy's default public directory
-COPY ./
+# Copy all files to Caddy's default serving directory
+COPY . /usr/share/caddy
