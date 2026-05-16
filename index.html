@@ -5,7 +5,44 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Kalyan Group</title>
 
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {
+      if(f.fbq)return;
+      n=f.fbq=function(){
+        n.callMethod ?
+        n.callMethod.apply(n,arguments) : n.queue.push(arguments)
+      };
+
+      if(!f._fbq)f._fbq=n;
+      n.push=n;
+      n.loaded=!0;
+      n.version='2.0';
+      n.queue=[];
+
+      t=b.createElement(e);
+      t.async=!0;
+      t.src=v;
+
+      s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)
+
+    }(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', '2700693100304082');
+    fbq('track', 'PageView');
+  </script>
+
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2700693100304082&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
   <style>
+
     *{
       margin:0;
       padding:0;
@@ -80,6 +117,10 @@
       cursor:pointer;
       transition:.3s;
       box-shadow:0 5px 15px rgba(0,0,0,.15);
+      display:block;
+      text-align:center;
+      text-decoration:none;
+      color:#000;
     }
 
     .download-btn:hover{
@@ -154,6 +195,10 @@
       font-size:24px;
       font-weight:800;
       cursor:pointer;
+      display:block;
+      text-align:center;
+      text-decoration:none;
+      color:#000;
     }
 
     @media(max-width:600px){
@@ -178,8 +223,11 @@
         font-size:15px;
         line-height:26px;
       }
+
     }
+
   </style>
+
 </head>
 
 <body>
@@ -207,7 +255,10 @@
 
     </div>
 
-    <a href="https://play.google.com/store/apps/details?id=com.kalyan.exptracker" class="download-btn" style="display:block;text-align:center;text-decoration:none;">
+    <a 
+      href="https://play.google.com/store/apps/details?id=com.kalyan.exptracker" 
+      class="download-btn"
+    >
       ⭐ DOWNLOAD APP 📱
     </a>
 
@@ -221,7 +272,7 @@
 
       <ul class="features">
         <li>☑️ Minimum Deposit – ₹300</li>
-        <li>🎯 Minimum Withdrawal – 1000</li>
+        <li>🎯 Minimum Withdrawal – ₹1000</li>
         <li>🕐 24/7 Instant Withdrawal</li>
         <li>🔒 100% Safe & Secure Platform</li>
         <li>💰 Auto Deposit & Auto Withdrawal</li>
@@ -251,10 +302,14 @@
         🏦 Auto Withdrawal |
         🕐 24×7 Support Available |
         📱 Multiple Payment Methods (Paytm, GPay, PhonePe)
+
         <br><br>
+
         🎁 Daily Bonus & Referral Rewards —
         Invite Friends & Earn More!
+
         <br>
+
         📲 Download Now and Start Playing Kalyan Group App Today!
       </div>
 
@@ -264,7 +319,10 @@
       © 2025 Kalyan Group | All Rights Reserved | Trusted Gaming Platform
     </div>
 
-    <a href="https://play.google.com/store/apps/details?id=com.kalyan.exptracker" class="bottom-btn" style="display:block;text-align:center;text-decoration:none;">
+    <a 
+      href="https://play.google.com/store/apps/details?id=com.kalyan.exptracker" 
+      class="bottom-btn"
+    >
       Download App Now
     </a>
 
